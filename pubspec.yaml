@@ -38,6 +38,7 @@ dependencies:
   # google_maps_flutter: ^2.10.1 # for location
   flutter_map: ^7.0.2 # for location
   latlong2: ^0.9.1  # for location
+  geolocator : ^13.0.1 #needed if you want to get the user’s current GPS location automatically
 
 dev_dependencies:
   flutter_test:
